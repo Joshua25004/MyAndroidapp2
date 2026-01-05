@@ -12,18 +12,19 @@ import retrofit2.Response
 
 class MainActivity : AppCompatActivity() {
 
-    private val apiKey = "PUT_YOUR_API_KEY_HERE"
+    private val apiKey = "ca47f9ef5e1b02e2b116370bf09d1834"
 
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
-        setContentView(R.layout.`activitymain.xml`)
+        setContentView(R.layout.activity_main)
 
         val etCity = findViewById<EditText>(R.id.etCity)
         val btnGetWeather = findViewById<Button>(R.id.btnGetWeather)
         val tvResult = findViewById<TextView>(R.id.tvResult)
 
         btnGetWeather.setOnClickListener {
-            val city = etCity.text.toString()
+            val city = etCity.text.toString().trim()
+
 
             if (city.isNotEmpty()) {
                 fetchWeather(city, tvResult)

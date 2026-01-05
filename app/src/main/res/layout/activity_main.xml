@@ -9,20 +9,24 @@
         android:id="@+id/etCity"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:hint="Enter City Name" />
+        android:hint="Enter City Name"
+        android:minHeight="48dp"
+        android:padding="12dp"
+        android:textSize="16sp" />
+
 
     <Button
         android:id="@+id/btnGetWeather"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:text="Get Weather"
-        android:layout_marginTop="10dp" />
+        android:layout_marginTop="10sp" />
 
     <TextView
         android:id="@+id/tvResult"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:textSize="18sp"
+        android:textSize="20sp"
         android:layout_marginTop="20dp" />
 
 </LinearLayout>
